@@ -313,6 +313,49 @@ the run of 29/11/2026 (commit 8fa6001). The function that computed it is not par
 repository version, so the cut-off above is read from the output and is unconfirmed; the measure
 cannot be regenerated from this repository until that function is added.
 
+**13.3 Sensitivity of the plausibility result (post hoc).** Written on 29/11/2026 after the §12
+run. (a) *Updated evidence table.* The literature workbook after the group's final coding differs
+from the table committed for §12 in four features (`creator_past_issues` 4 to 5 studies,
+`n_changes` 3 to 4, `n_components` 0 to 1, `priority_rank` 14 to 13). Rule A is applied to the
+updated table (`docs/literature/feature_evidence_v2_final_coding.csv`) and both versions are
+reported; the committed version stays the primary result. (b) *Specification rule.* The
+project specification grades a feature strong only with at least two independent teams,
+consistent direction, every study scoring 4 or more of 5 and one time-aware study. The same
+importance values are compared with the grades of that rule taken from the workbook (column L).
+Direction was coded for very few features, so no feature can be graded strong under it. Both analyses are exploratory,
+set no pass mark, and do not replace the §12 result. Output:
+`reports/stage9_supplementary/plausibility_summary_v2_final_coding.csv` and
+`plausibility_sensitivity_spec_rule.csv` (computed with the §12 function and a short script
+that is not part of this repository version).
+
+## 14. Deletion fidelity of the explanations (addendum)
+
+Written on 29/11/2026, **before the fidelity analysis was run**, and after the stage 9 results of §13
+were read. It supplies the fidelity measure that the supervisor's note of 28/11/2026 asks for and
+that §9 to §13 do not contain. Sections 2 to 13 are not changed. No test-period issue is scored or
+explained, and nothing here is used to change a model, feature, threshold, calibration or template.
+
+**Question.** Does deleting the features that TreeSHAP ranks highest for an issue move the model's
+output more than deleting the same number of random features?
+
+**Data.** Development rows only: the last validation fold of §2 and the selected XGBoost
+configuration from `reports/stage5_models/tuning_results.csv`, trained on the rows known before the
+fold starts (the setting of §11). A fixed random sample of 500 issues of the fold is explained.
+
+**Measure.** For k = 1, 3 and 5, per issue: the k features with the largest absolute SHAP value are
+"deleted" (set to the training median of that feature) and the absolute change in the model margin
+is recorded. The same is done for k random features (20 draws per issue, averaged). Reported per
+tolerance: the mean change for top-k features, the mean change for random features, their ratio, and
+the share of issues for which the top-k change exceeds the random change.
+
+**Status.** No pass mark is set before or after the run. A ratio above 1 and a share above one half
+are the direction a faithful explanation should show; the values are reported as found. Replacing a
+feature by its median is one of several possible ways to delete it, and it can create combinations
+the model never saw, so the result is evidence about this definition only. Features that act through
+missingness or interact with others can behave differently. Output:
+`reports/stage9_supplementary/fidelity_summary.csv`; function `deletion_fidelity` in
+`src/schedule_guard/evaluate/supplementary.py`; run with `make fidelity`.
+
 ## Change log
 
 | Date | Section | Change | Reason | Record |
@@ -324,3 +367,5 @@ cannot be regenerated from this repository until that function is added.
 | 2026-11-28 | §11 | Added seed stability of the SHAP explanations on a development fold; stage 9 script `run_stability.py` | Supplies the stability measure that §9 listed as not computed (supervisor's evidence requirement). Written before it was run | ADR 0010 |
 | 2026-11-28 | §12 | Added plausibility of the global SHAP importance against the literature evidence (Rule A grades); stage 9 script `run_plausibility.py` | Supplies the coherence measure that §9 listed as not computed (supervisor's evidence requirement). Rule and measures written before it was run | ADR 0011 |
 | 2026-11-29 | §13 | Recorded stage 9 results as found; added exploratory monotonicity measure | Written **after** the stage 9 runs and after their outputs were read, so not pre-registered; supervisor evidence requirement | ADR 0012 |
+| 2026-11-29 | §13.3 | Added sensitivity analyses of the plausibility result (updated evidence table; specification grading rule) | Written after the §12 run; exploratory; specification grades evidence by direction and quality | ADR 0012 |
+| 2026-11-29 | §14 | Added deletion fidelity of the SHAP explanations on a development fold; stage 9 script `run_fidelity.py` | Supplies the fidelity measure requested in the supervisor's note of 28/11/2026. Written before it was run | ADR 0013 |

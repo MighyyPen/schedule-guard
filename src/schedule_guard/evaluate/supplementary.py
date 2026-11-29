@@ -505,3 +505,78 @@ __all__ = [
     "plausibility",
     "known_before",
 ]
+
+
+# ---- §14 deletion fidelity (development only) ---------------------------------------------
+
+FIDELITY_KS: tuple[int, ...] = (1, 3, 5)
+FIDELITY_SAMPLE = 500
+FIDELITY_DRAWS = 20
+
+
+def deletion_fidelity(
+    dev: pd.DataFrame,
+    params: Mapping[str, Any],
+    tolerance: int,
+    ks: Sequence[int] = FIDELITY_KS,
+    n_sample: int = FIDELITY_SAMPLE,
+    n_draws: int = FIDELITY_DRAWS,
+    fold: int = -1,
+) -> pd.DataFrame:
+    """Deletion fidelity of TreeSHAP on one development validation fold (§14).
+
+    The selected XGBoost configuration is trained on the rows known before the fold starts and a
+    fixed random sample of the fold's rows is explained. For each ``k``, the ``k`` features with
+    the largest |SHAP| of a row are "deleted" (set to the training median of that feature) and the
+    change in the model's margin is recorded. The same is done with ``k`` features chosen at
+    random (``n_draws`` draws per row, averaged). If the explanation is faithful, deleting the
+    explained features should move the model more than deleting random features. Returns one row
+    per ``k``. No pass mark is set.
+    """
+    if (dev["snapshot_time"] >= pd.Timestamp(TEST_CUTOFF)).any():
+        raise ValueError("deletion_fidelity received rows from the test period")
+    f = validation_folds(dev)[fold]
+    train, val = dev.iloc[f.train], dev.iloc[f.validation]
+    if len(val) > n_sample:
+        val = val.iloc[
+            np.sort(np.random.default_rng(RANDOM_SEED).choice(len(val), n_sample, replace=False))
+        ]
+    y = train[f"late_{tolerance}d"].to_numpy(int)
+    X, Xv = train[list(FEATURE_NAMES)].to_numpy(float), val[list(FEATURE_NAMES)].to_numpy(float)
+    model = build_model("xgboost", dict(params), y).set_params(random_state=RANDOM_SEED).fit(X, y)
+    res = tree_shap(model, Xv)
+    with np.errstate(all="ignore"):
+        medians = np.nan_to_num(np.nanmedian(X, axis=0), nan=0.0)
+    rank = np.argsort(-np.abs(res.values), axis=1, kind="stable")
+    rng = np.random.default_rng(RANDOM_SEED)
+    n, n_feat = Xv.shape
+
+    def margin_after(cols: np.ndarray) -> np.ndarray:
+        Xd = Xv.copy()
+        rows = np.arange(n)[:, None]
+        Xd[rows, cols] = medians[cols]
+        return np.asarray(model.predict(Xd, output_margin=True), dtype=float)
+
+    base = np.asarray(model.predict(Xv, output_margin=True), dtype=float)
+    out = []
+    for k in ks:
+        top = np.abs(margin_after(rank[:, :k]) - base)
+        rnd = np.zeros(n)
+        for _ in range(n_draws):
+            cols = np.argsort(rng.random((n, n_feat)), axis=1)[:, :k]
+            rnd += np.abs(margin_after(cols) - base)
+        rnd /= n_draws
+        out.append(
+            {
+                "tolerance_days": tolerance,
+                "k": k,
+                "n_issues": n,
+                "mean_abs_change_top_k": float(top.mean()),
+                "mean_abs_change_random_k": float(rnd.mean()),
+                "ratio_top_to_random": (
+                    float(top.mean() / rnd.mean()) if rnd.mean() else float("nan")
+                ),
+                "share_issues_top_gt_random": float((top > rnd).mean()),
+            }
+        )
+    return pd.DataFrame(out)

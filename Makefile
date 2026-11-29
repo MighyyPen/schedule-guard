@@ -76,6 +76,9 @@ recency: ## Stage 9: drift and recency check on development folds only (protocol
 stability: ## Stage 9: seed stability of SHAP explanations on a development fold (protocol §11)
 	$(BIN)/python reports/stage9_supplementary/run_stability.py
 
+fidelity: ## Stage 9: deletion fidelity of SHAP explanations on a development fold (protocol §14)
+	$(BIN)/python reports/stage9_supplementary/run_fidelity.py
+
 plausibility: ## Stage 9: global SHAP importance against the literature evidence grades (protocol §12)
 	$(BIN)/python reports/stage9_supplementary/run_plausibility.py
 

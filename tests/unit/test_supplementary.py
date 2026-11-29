@@ -224,3 +224,13 @@ def test_plausibility_rejects_missing_features():
     imp = pd.DataFrame({"tolerance_days": [0], "feature": ["a"], "mean_abs_shap": [0.1]})
     with pytest.raises(ValueError, match="matched"):
         sup.plausibility(imp, _evidence())
+
+
+def test_deletion_fidelity_shape_and_refusal():
+    dev = development(_dev(n=1200), TEST_CUTOFF)
+    out = sup.deletion_fidelity(dev, FIXED, 0, ks=(1, 3), n_sample=150, n_draws=5)
+    assert list(out["k"]) == [1, 3] and (out["n_issues"] <= 150).all()
+    assert (out["mean_abs_change_top_k"] >= 0).all()
+    assert out["share_issues_top_gt_random"].between(0, 1).all()
+    with pytest.raises(ValueError, match="test period"):
+        sup.deletion_fidelity(_dev(with_test=True), FIXED, 0)
