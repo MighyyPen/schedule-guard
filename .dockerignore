@@ -1,0 +1,12 @@
+# Only the app, its package and the lock file go into the image (see Dockerfile).
+.env
+.env.*
+data/
+reports/
+tests/
+docs/
+.venv/
+.git/
+**/__pycache__/
+*.pdf
+Claude outputs/

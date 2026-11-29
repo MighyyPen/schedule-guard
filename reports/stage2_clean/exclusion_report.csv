@@ -1,0 +1,19 @@
+project,stage,step,n_before,n_dropped,n_after,drop_rate
+JBIDE,archive,issues in archive (current project),27295,0,27295,0.0000
+JBIDE,import,duplicate_issue,27295,0,27295,0.0000
+JBIDE,clean,missing_id,27295,0,27295,0.0000
+JBIDE,clean,missing_created,27295,0,27295,0.0000
+JBIDE,clean,resolved_before_created,27295,0,27295,0.0000
+JBIDE,clean,clean issues stored,27295,0,27295,0.0000
+FLINK,archive,issues in archive (current project),25492,0,25492,0.0000
+FLINK,import,duplicate_issue,25492,0,25492,0.0000
+FLINK,clean,missing_id,25492,0,25492,0.0000
+FLINK,clean,missing_created,25492,0,25492,0.0000
+FLINK,clean,resolved_before_created,25492,0,25492,0.0000
+FLINK,clean,clean issues stored,25492,0,25492,0.0000
+JRASERVER,archive,issues in archive (current project),47225,0,47225,0.0000
+JRASERVER,import,duplicate_issue,47225,2,47223,0.0000
+JRASERVER,clean,missing_id,47223,0,47223,0.0000
+JRASERVER,clean,missing_created,47223,0,47223,0.0000
+JRASERVER,clean,resolved_before_created,47223,0,47223,0.0000
+JRASERVER,clean,clean issues stored,47223,0,47223,0.0000

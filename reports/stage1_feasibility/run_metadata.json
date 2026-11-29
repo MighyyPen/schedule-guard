@@ -1,0 +1,45 @@
+{
+  "dataset_url": "https://zenodo.org/records/15719919/files/2025-06-23%20ThePublicJiraDataset.zip?download=1",
+  "dataset_md5": "skipped",
+  "archive_member": "ThePublicJiraDataset/3. DataDump/mongodump-JiraReposAnon.archive",
+  "tolerances_days": [
+    0,
+    1,
+    7
+  ],
+  "deadline_sources": [
+    "due",
+    "target_end",
+    "fix_version",
+    "sprint"
+  ],
+  "criteria": {
+    "min_labelled": 1000,
+    "min_minority_share": 0.1,
+    "min_span_years": 2.0,
+    "min_test_minority": 30
+  },
+  "docs_per_repo": {
+    "Apache": 1014926,
+    "Hyperledger": 28146,
+    "IntelDAOS": 9474,
+    "JFrog": 15535,
+    "Jira": 274545,
+    "JiraEcosystem": 41866,
+    "MariaDB": 31229,
+    "Mindville": 2134,
+    "Mojang": 420819,
+    "MongoDB": 137172,
+    "Qt": 148579,
+    "RedHat": 353000,
+    "Sakai": 50550,
+    "SecondLife": 1867,
+    "Sonatype": 87284,
+    "Spring": 69156
+  },
+  "docs_total": 2686282,
+  "docs_skipped_no_project_or_created": 0,
+  "rows_written_min_labelled": 100,
+  "qualifying_rows": 88,
+  "runtime_seconds": 272
+}

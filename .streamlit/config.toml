@@ -1,0 +1,7 @@
+# Streamlit settings for the read-only research prototype.
+[client]
+toolbarMode = "viewer"     # hide the developer "Deploy" toolbar
+showErrorDetails = false   # never show tracebacks (which could include connection details)
+
+[browser]
+gatherUsageStats = false

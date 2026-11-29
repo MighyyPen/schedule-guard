@@ -1,0 +1,5 @@
+utc_time,git_commit,script,reads,purpose
+2026-11-29T16:03:23+00:00,8fa6001,run_explanation_quality.py,explanations,protocol §9 measures
+2026-11-29T16:03:37+00:00,8fa6001,run_error_analysis.py,"predictions(test), explanations",protocol §10.1 error analysis
+2026-11-29T16:03:44+00:00,8fa6001,run_recency_check.py,"features.parquet (development rows only), tuning_results.csv",§10.2 JRASERVER
+2026-11-29T16:04:27+00:00,8fa6001,run_stability.py,"features.parquet (development rows only), tuning_results.csv",§11

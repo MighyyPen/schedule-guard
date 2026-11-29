@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "schedule-guard"
+version = "0.1.0"
+description = "Explainable schedule-slippage prediction for Jira issues (UWS MSc Group 11 research prototype)."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "pandas==3.0.6",
+    "pymongo==4.19.0",
+    "xgboost==3.2.0",
+    "scikit-learn==1.9.1",
+    "shap==0.51.0",
+    "streamlit==1.66.0",
+    "python-dotenv==1.2.4",
+    "joblib==1.6.0",
+    "pyarrow==26.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest==9.1.1",
+    "playwright==1.64.0",
+    "ruff==0.17.1",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+addopts = "--import-mode=importlib"
+markers = ["perf: slow response-time tests (make test-perf)"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+src = ["src", "tests", "app"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]

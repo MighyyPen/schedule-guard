@@ -1,0 +1,4 @@
+model_version,tolerance_days,explanations,max_additivity_error,over_1e-6,over_1e-5
+xgb-late-v1-0d-d2c35d7b,0,5974,1.2935634003952146e-06,21,0
+xgb-late-v1-1d-fb1f5a24,1,5974,1.8343562260270119e-06,123,0
+xgb-late-v1-7d-99665d40,7,5974,1.2753007467836142e-06,1,0

@@ -1,0 +1,13 @@
+xgb-late-v1-0d-d2c35d7b (0d): 5974 explanations for 5974 test predictions (missing 0)
+  additivity: max 1.294e-06; above 1e-6: 21; above 1e-5: 0
+  statements: 29870; not traceable: 0; causal wording: 0
+  id/display mismatches: 0; recomputed 30, differing: 0
+xgb-late-v1-1d-fb1f5a24 (1d): 5974 explanations for 5974 test predictions (missing 0)
+  additivity: max 1.834e-06; above 1e-6: 123; above 1e-5: 0
+  statements: 29870; not traceable: 0; causal wording: 0
+  id/display mismatches: 0; recomputed 30, differing: 0
+xgb-late-v1-7d-99665d40 (7d): 5974 explanations for 5974 test predictions (missing 0)
+  additivity: max 1.275e-06; above 1e-6: 1; above 1e-5: 0
+  statements: 29870; not traceable: 0; causal wording: 0
+  id/display mismatches: 0; recomputed 30, differing: 0
+failures: 0 (sample seed note: MongoDB $sample, seed 42 not applicable)

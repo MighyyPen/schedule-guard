@@ -1,0 +1,13 @@
+model_type,tolerance_days,model_version,config_index,cv_auc_pr_mean,cv_auc_pr_sd,platt_a,platt_b,threshold,oof_f1,n_train_final,params
+xgboost,0,xgb-late-v1-0d-d2c35d7b,4,0.3016,0.0406,1.1465,-1.44,0.1753,0.3612,23348,"{""n_estimators"": 355, ""max_depth"": 5, ""learning_rate"": 0.011606558734739106, ""subsample"": 0.6617157968270191, ""colsample_bytree"": 0.8415244766212273, ""min_child_weight"": 19.0, ""reg_lambda"": 8.610323423725239, ""gamma"": 1.6291267906907598}"
+logistic_regression,0,lr-late-v1-0d-46b141bb,15,0.2541,0.0343,0.7602,-1.5165,0.166,0.3199,23348,"{""C"": 0.0010480659819892188}"
+random_forest,0,rf-late-v1-0d-7592f831,40,0.2909,0.041,1.2839,-1.2717,0.1794,0.3569,23348,"{""n_estimators"": 100, ""max_depth"": 12, ""min_samples_leaf"": 6, ""max_features"": ""sqrt""}"
+prevalence,0,prev-late-v1-0d-46511684,0,0.1716,0.0278,1.0,0.0,0.1736,0.2929,23348,null
+xgboost,1,xgb-late-v1-1d-fb1f5a24,31,0.2858,0.0363,1.0332,-1.436,0.18,0.3454,23348,"{""n_estimators"": 317, ""max_depth"": 5, ""learning_rate"": 0.016313759647946173, ""subsample"": 0.6055745150832806, ""colsample_bytree"": 0.6148280149994276, ""min_child_weight"": 11.0, ""reg_lambda"": 0.18350353528904736, ""gamma"": 3.3882933680642875}"
+logistic_regression,1,lr-late-v1-1d-77be6c7f,15,0.2434,0.0326,0.746,-1.5827,0.1541,0.3042,23348,"{""C"": 0.0010480659819892188}"
+random_forest,1,rf-late-v1-1d-17b9a918,45,0.2753,0.0387,1.3302,-1.4066,0.1764,0.3455,23348,"{""n_estimators"": 500, ""max_depth"": 16, ""min_samples_leaf"": 29, ""max_features"": ""sqrt""}"
+prevalence,1,prev-late-v1-1d-2afbc46c,0,0.1604,0.0245,1.0,0.0,0.1652,0.2764,23348,null
+xgboost,7,xgb-late-v1-7d-99665d40,28,0.2495,0.0343,0.9181,-1.5898,0.1524,0.3167,23348,"{""n_estimators"": 181, ""max_depth"": 5, ""learning_rate"": 0.029286368148972824, ""subsample"": 0.9088049728443952, ""colsample_bytree"": 0.8308306315838805, ""min_child_weight"": 9.0, ""reg_lambda"": 0.1545017262345615, ""gamma"": 3.73394805674513}"
+logistic_regression,7,lr-late-v1-7d-97f5f04e,28,0.2139,0.0264,0.5389,-1.7375,0.162,0.2758,23348,"{""C"": 0.004272551880651513}"
+random_forest,7,rf-late-v1-7d-5d33c655,7,0.2453,0.0384,1.2045,-1.5176,0.179,0.3202,23348,"{""n_estimators"": 300, ""max_depth"": 16, ""min_samples_leaf"": 21, ""max_features"": ""sqrt""}"
+prevalence,7,prev-late-v1-7d-c1297fdd,0,0.1417,0.0275,1.0,0.0,0.1475,0.2482,23348,null

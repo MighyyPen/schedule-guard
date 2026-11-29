@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <style>
+    #vis.vega-embed {
+      width: 100%;
+      display: flex;
+    }
+
+    #vis.vega-embed details,
+    #vis.vega-embed details summary {
+      position: relative;
+    }
+  </style>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/vega@6"></script>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/vega-lite@6.4.1"></script>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/vega-embed@7"></script>
+</head>
+<body>
+  <div id="vis"></div>
+  <script>
+    (function(vegaEmbed) {
+      var spec = {"config": {"view": {"continuousWidth": 300, "continuousHeight": 300}}, "layer": [{"data": {"name": "data-970df35f3e13f0c017db87a9dd6db97b"}, "mark": {"type": "rule"}, "encoding": {"color": {"field": "tolerance_days", "title": "Tolerance (days)", "type": "ordinal"}, "x": {"field": "ci_low", "title": "AUC-PR difference (95% CI)", "type": "quantitative"}, "x2": {"field": "ci_high"}, "y": {"field": "comparison", "title": null, "type": "nominal"}}}, {"data": {"name": "data-970df35f3e13f0c017db87a9dd6db97b"}, "mark": {"type": "point", "filled": true}, "encoding": {"color": {"field": "tolerance_days", "title": "Tolerance (days)", "type": "ordinal"}, "x": {"field": "auc_pr_difference", "type": "quantitative"}, "y": {"field": "comparison", "title": null, "type": "nominal"}}}, {"data": {"name": "data-d285a7403ed98ae579761d64a864032b"}, "mark": {"type": "rule", "color": "grey"}, "encoding": {"x": {"field": "x", "type": "quantitative"}}}], "height": 160, "title": "XGBoost minus each baseline, test period", "width": 520, "$schema": "https://vega.github.io/schema/vega-lite/v6.4.1.json", "datasets": {"data-970df35f3e13f0c017db87a9dd6db97b": [{"tolerance_days": 0, "scope": "all", "comparison": "xgboost - logistic_regression", "auc_pr_difference": 0.016610622931812036, "ci_low": -0.0015511178033542135, "ci_high": 0.03602122151165673, "xgboost_better": false, "baseline_better": false, "n_resamples": 2000}, {"tolerance_days": 0, "scope": "all", "comparison": "xgboost - random_forest", "auc_pr_difference": 0.013566075008938167, "ci_low": 0.0013011686082370383, "ci_high": 0.02570143008188208, "xgboost_better": true, "baseline_better": false, "n_resamples": 2000}, {"tolerance_days": 0, "scope": "all", "comparison": "xgboost - prevalence", "auc_pr_difference": 0.09851447284103051, "ci_low": 0.07912247433191902, "ci_high": 0.1233688700271013, "xgboost_better": true, "baseline_better": false, "n_resamples": 2000}, {"tolerance_days": 1, "scope": "all", "comparison": "xgboost - logistic_regression", "auc_pr_difference": 0.016400982097781736, "ci_low": -0.002119884327190235, "ci_high": 0.03380266931765591, "xgboost_better": false, "baseline_better": false, "n_resamples": 2000}, {"tolerance_days": 1, "scope": "all", "comparison": "xgboost - random_forest", "auc_pr_difference": 0.0004431140341591422, "ci_low": -0.008385884436947452, "ci_high": 0.007914373512995062, "xgboost_better": false, "baseline_better": false, "n_resamples": 2000}, {"tolerance_days": 1, "scope": "all", "comparison": "xgboost - prevalence", "auc_pr_difference": 0.08480621114527949, "ci_low": 0.06564768049098209, "ci_high": 0.10788298846106012, "xgboost_better": true, "baseline_better": false, "n_resamples": 2000}, {"tolerance_days": 7, "scope": "all", "comparison": "xgboost - logistic_regression", "auc_pr_difference": 0.013669781518698243, "ci_low": -0.001697191922208273, "ci_high": 0.03012836879171069, "xgboost_better": false, "baseline_better": false, "n_resamples": 2000}, {"tolerance_days": 7, "scope": "all", "comparison": "xgboost - random_forest", "auc_pr_difference": 0.004236818987573915, "ci_low": -0.004890376312084455, "ci_high": 0.014041379103389748, "xgboost_better": false, "baseline_better": false, "n_resamples": 2000}, {"tolerance_days": 7, "scope": "all", "comparison": "xgboost - prevalence", "auc_pr_difference": 0.06945810096733648, "ci_low": 0.0529533028453311, "ci_high": 0.09211356338935693, "xgboost_better": true, "baseline_better": false, "n_resamples": 2000}], "data-d285a7403ed98ae579761d64a864032b": [{"x": 0}]}};
+      var embedOpt = {"mode": "vega-lite"};
+
+      function showError(el, error){
+          el.innerHTML = ('<div style="color:red;">'
+                          + '<p>JavaScript Error: ' + error.message + '</p>'
+                          + "<p>This usually means there's a typo in your chart specification. "
+                          + "See the javascript console for the full traceback.</p>"
+                          + '</div>');
+          throw error;
+      }
+      const el = document.getElementById('vis');
+      vegaEmbed("#vis", spec, embedOpt)
+        .catch(error => showError(el, error));
+    })(vegaEmbed);
+
+  </script>
+</body>
+</html>

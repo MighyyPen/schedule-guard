@@ -1,0 +1,52 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Data (never commit dataset files)
+data/*
+!data/.gitkeep
+
+# Model binaries
+*.pkl
+*.pickle
+*.joblib
+*.onnx
+*.ubj
+# Anchored to the repo root so src/schedule_guard/models/ (code) is not ignored
+/models/
+/artifacts/
+
+# Python caches / build
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Playwright / Streamlit
+test-results/
+playwright-report/
+.streamlit/secrets.toml
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/
+.venv-lock/
+
+# Project documents (kept locally, not in the repo)
+Schedule_Guard_MSc_Project_Specification.pdf
+
+# Local Claude output files (status spreadsheets etc.), not part of the repo
+/Claude outputs/

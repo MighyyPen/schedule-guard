@@ -1,0 +1,40 @@
+project,stage,step,n_before,n_dropped,n_after,drop_rate
+JBIDE,archive,issues in archive (current project),27295,0,27295,0.0000
+JBIDE,import,duplicate_issue,27295,0,27295,0.0000
+JBIDE,clean,missing_id,27295,0,27295,0.0000
+JBIDE,clean,missing_created,27295,0,27295,0.0000
+JBIDE,clean,resolved_before_created,27295,0,27295,0.0000
+JBIDE,clean,issues stored,27295,0,27295,0.0000
+JBIDE,label,unresolved,27295,1250,26045,0.0458
+JBIDE,label,not_completed,26045,5974,20071,0.2294
+JBIDE,label,no_fix_version,20071,249,19822,0.0124
+JBIDE,label,fix_version_set_at_or_after_resolution,19822,1285,18537,0.0648
+JBIDE,label,fix_version_without_release_date,18537,2092,16445,0.1129
+JBIDE,label,fix_version_set_after_release,16445,499,15946,0.0303
+JBIDE,label,labels stored,15946,0,15946,0.0000
+FLINK,archive,issues in archive (current project),25492,0,25492,0.0000
+FLINK,import,duplicate_issue,25492,0,25492,0.0000
+FLINK,clean,missing_id,25492,0,25492,0.0000
+FLINK,clean,missing_created,25492,0,25492,0.0000
+FLINK,clean,resolved_before_created,25492,0,25492,0.0000
+FLINK,clean,issues stored,25492,0,25492,0.0000
+FLINK,label,unresolved,25492,4094,21398,0.1606
+FLINK,label,not_completed,21398,5046,16352,0.2358
+FLINK,label,no_fix_version,16352,1615,14737,0.0988
+FLINK,label,fix_version_set_at_or_after_resolution,14737,4981,9756,0.3380
+FLINK,label,fix_version_without_release_date,9756,1531,8225,0.1569
+FLINK,label,fix_version_set_after_release,8225,110,8115,0.0134
+FLINK,label,labels stored,8115,0,8115,0.0000
+JRASERVER,archive,issues in archive (current project),47225,0,47225,0.0000
+JRASERVER,import,duplicate_issue,47225,2,47223,0.0000
+JRASERVER,clean,missing_id,47223,0,47223,0.0000
+JRASERVER,clean,missing_created,47223,0,47223,0.0000
+JRASERVER,clean,resolved_before_created,47223,0,47223,0.0000
+JRASERVER,clean,issues stored,47223,0,47223,0.0000
+JRASERVER,label,unresolved,47223,8547,38676,0.1810
+JRASERVER,label,not_completed,38676,24920,13756,0.6443
+JRASERVER,label,no_fix_version,13756,2953,10803,0.2147
+JRASERVER,label,fix_version_set_at_or_after_resolution,10803,2079,8724,0.1924
+JRASERVER,label,fix_version_without_release_date,8724,2480,6244,0.2843
+JRASERVER,label,fix_version_set_after_release,6244,479,5765,0.0767
+JRASERVER,label,labels stored,5765,0,5765,0.0000

@@ -1,0 +1,17 @@
+labels: 29826 vs 29826; identical: True
+current model versions: 12 vs 12; identical: True
+  predictions lr-late-v1-0d-46b141bb: 15515 vs 15515; bit-identical
+  predictions lr-late-v1-1d-77be6c7f: 15515 vs 15515; bit-identical
+  predictions lr-late-v1-7d-97f5f04e: 15515 vs 15515; bit-identical
+  predictions prev-late-v1-0d-46511684: 15515 vs 15515; bit-identical
+  predictions prev-late-v1-1d-2afbc46c: 15515 vs 15515; bit-identical
+  predictions prev-late-v1-7d-c1297fdd: 15515 vs 15515; bit-identical
+  predictions rf-late-v1-0d-7592f831: 15515 vs 15515; numerically identical (max |diff| 4.4e-16, 0 decision flips)
+  predictions rf-late-v1-1d-17b9a918: 15515 vs 15515; numerically identical (max |diff| 4.4e-16, 0 decision flips)
+  predictions rf-late-v1-7d-5d33c655: 15515 vs 15515; numerically identical (max |diff| 3.3e-16, 0 decision flips)
+  predictions xgb-late-v1-0d-d2c35d7b: 15515 vs 15515; bit-identical
+  predictions xgb-late-v1-1d-fb1f5a24: 15515 vs 15515; bit-identical
+  predictions xgb-late-v1-7d-99665d40: 15515 vs 15515; bit-identical
+explanations: 17922 vs 17922; differing: 0
+feature importance: 108 vs 108 rows; identical: True
+differences: 0

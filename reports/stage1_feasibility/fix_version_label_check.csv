@@ -1,0 +1,11 @@
+repo,project,late_at_0d,n,moved_off_first_version,share_moved,first_version_unreleased_flag
+Apache,FLINK,False,7128,343,0.048,122
+Apache,FLINK,True,987,753,0.763,14
+Apache,IGNITE,False,6291,814,0.129,0
+Apache,IGNITE,True,1013,971,0.959,0
+Jira,JRASERVER,False,4732,551,0.116,5
+Jira,JRASERVER,True,1033,733,0.710,3
+RedHat,ISPN,False,4868,642,0.132,7
+RedHat,ISPN,True,1578,1243,0.788,1
+RedHat,JBIDE,False,12901,1514,0.117,128
+RedHat,JBIDE,True,3045,2593,0.852,30
