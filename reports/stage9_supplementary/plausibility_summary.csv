@@ -1,0 +1,4 @@
+tolerance_days,features_in_scope,top_k,top_strong,top_strong_or_moderate,top_none,share_of_importance_on_strong,share_of_importance_on_none,spearman_importance_vs_n_studies,all_features_strong,all_features_strong_or_moderate
+0,33,10,4,6,2,0.251927590829337,0.3041588609983331,0.21043302888150064,8,14
+1,33,10,4,6,2,0.2510725953822314,0.29260780857731034,0.21008663706441175,8,14
+7,33,10,3,4,4,0.22328376538128158,0.33118163819442137,0.04277938941047791,8,14
