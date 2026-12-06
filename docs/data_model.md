@@ -258,3 +258,5 @@ prediction; implemented in stage 6).
 2. **Models per tolerance:** one model per tolerance, three per model type. *Approved.*
 3. **Explanations for baselines:** XGBoost only (TreeSHAP); baselines get predictions but no
    explanations. *Approved with the contract.*
+
+   Maintained by Group 11
