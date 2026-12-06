@@ -58,3 +58,5 @@ Each box is tested:
 
 Field-by-field: [`docs/data_model.md`](../data_model.md). Decisions:
 [`docs/decisions/`](../decisions/).
+
+Maintained by Group 11.
