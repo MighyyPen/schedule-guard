@@ -1,10 +1,5 @@
 # Evaluation protocol
 
-> **Draft — awaiting group review** (owed by Oluwayemi per the meeting brief). Drafted by Claude
-> on 2026-10-22 so modelling can proceed, as CLAUDE.md §13 instructs. It is committed **before any
-> model has been trained** (CLAUDE.md §5.4). From this commit on, any change to splits, metrics,
-> decision rules or comparisons is recorded as an ADR with its reason. A change is never made
-> because of results.
 
 ## 1. Data and unit of analysis
 
