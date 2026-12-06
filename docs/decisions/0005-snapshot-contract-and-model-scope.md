@@ -1,6 +1,6 @@
 # 0005 — Prediction snapshot, field contract, models per tolerance, calibrated display
 
-- **Status:** Accepted — approved by Blessing on 2026-10-22
+- **Status:** Accepted — approved by Marvel on 2026-10-22
 - **Evidence:** `docs/label_spec.md` §6 (timing data); `docs/data_model.md` (contract)
 
 ## Context
