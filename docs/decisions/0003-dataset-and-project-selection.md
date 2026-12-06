@@ -99,3 +99,5 @@ first fix version and on-time issues mostly not.
   document sets them, and approved with this ADR.
 - The meeting brief (authoritative source 1) could not be opened from this account, so this
   decision is checked against CLAUDE.md and the project specification only.
+
+Maintained by Group 11

@@ -24,3 +24,5 @@ with other seeds. The test period was scored once and must not be scored again (
   tests. It needs only `features.parquet` and the committed `tuning_results.csv`, so it can be run
   on any machine and does not depend on which database was rebuilt.
 - It tests sensitivity to the training seed only. Plausibility stays not computed.
+
+Maintained by Group 11

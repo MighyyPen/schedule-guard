@@ -24,3 +24,5 @@ literature workbook now holds the supporting studies for each feature.
   `make plausibility`, three unit tests. It reads only committed files.
 - It shows consistency with earlier studies, not correctness. Absence of literature is not
   evidence against a feature.
+
+Maintained by Group 11

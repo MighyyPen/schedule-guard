@@ -27,3 +27,5 @@ differences in §4.8 rest on evidence and not on conjecture. The test period was
 - The test-access log (stage 8) is unchanged; stage 9 has its own log because it reads stored
   records and does not score.
 - Stability across seeds stays not done (§9).
+
+Maintained by Group 11

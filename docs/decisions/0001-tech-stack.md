@@ -46,3 +46,5 @@ Dependencies are pinned in `pyproject.toml` (single source of truth).
 - Atlas free tier (512 MB) may be too small; the fallback is local MongoDB, with no code change
   beyond `MONGO_URI`.
 - Changing any part of this stack requires group agreement and a new ADR.
+
+Maintained by Group 11

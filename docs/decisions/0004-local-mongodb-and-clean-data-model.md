@@ -37,3 +37,5 @@ authentication, which other projects may use. The Public Jira Dataset cannot be 
   a new ADR.
 - CI runs the integration tests against a throwaway `mongo:8.2` service container with CI-only
   credentials; no real data reaches CI.
+
+Maintained by Group 11

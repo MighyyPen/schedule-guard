@@ -27,3 +27,5 @@ clean-machine rebuild in week 14 could produce different numbers from the ones r
   Linux (CI).
 - The lock has no hashes, so it pins versions but does not verify downloaded files.
 - Changing a dependency is a two-step change: edit `pyproject.toml`, then `make lock`.
+
+Maintained by Group 11

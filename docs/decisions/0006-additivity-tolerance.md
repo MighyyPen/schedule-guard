@@ -63,3 +63,5 @@ model's own gap. On the stored explanations (`reports/stage6_explanations/verifi
 extreme test model with outputs around ±11 reached 1.2e-5. The real models' outputs lie between
 −2.2 and 1.4. A future model with much more extreme scores would need this tolerance revisited
 by ADR (`tests/explain/test_explanations.py::test_rounding_grows_with_output_size`).
+
+Maintained by Group 11

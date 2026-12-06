@@ -31,3 +31,5 @@ Two issues sharing a display id would make the app show the wrong issue's explan
   model versions). No result changes: display ids are labels, not inputs.
 - **Anonymity unchanged:** ids are still derived from `issue_id` with a fixed salt; Jira keys
   are never shown.
+
+Maintained by Group 11

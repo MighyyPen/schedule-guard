@@ -19,3 +19,5 @@ monotonicity table that no earlier section specified.
 - The dissertation labels the monotonicity result as post hoc.
 - The monotonicity table is committed as supplied; the code that produced it is not in this repository, so it cannot be regenerated here until that code is added.
 - Honest dating matters more than a tidy record: the addendum says it was written after the runs.
+
+Maintained by Group 11

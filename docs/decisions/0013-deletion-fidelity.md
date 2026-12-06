@@ -17,3 +17,5 @@ test-period scoring, no pass mark, results reported as found.
 - Adds `deletion_fidelity`, `run_fidelity.py`, `make fidelity` and one unit test.
 - The result is evidence about this deletion definition only (median replacement).
 - The access log records the run.
+
+Maintained by Group 11

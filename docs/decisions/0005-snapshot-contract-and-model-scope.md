@@ -39,3 +39,5 @@ The late label is per issue (ADR 0003, `late-v1`). Before features (stage 4) and
 - **Mock data:** mock data and the app can now be built against the contract (CLAUDE.md §7).
 - **Optional sensitivity analysis:** weekly snapshots (option C) remain an optional stage 8
   sensitivity analysis. If added, `snapshot_time` joins the key by ADR.
+
+Maintained by Group 11
