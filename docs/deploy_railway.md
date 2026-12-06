@@ -5,7 +5,7 @@
 > outputs it shows. Never put a connection string in a committed file, on a command line, or in
 > chat. Pass secrets on stdin, and mask passwords in any output (`sed -E 's#//([^:/]+):[^@]+@#//\1:****@#g'`).
 
-**Current deployment (2026-11-03):** Railway account of Afenifere Yusuff, project
+**Current deployment (2026-11-03):** Railway account, project
 `talented-rebirth`, environment `production`, region US West (`sfo`).
 
 ## What runs where
