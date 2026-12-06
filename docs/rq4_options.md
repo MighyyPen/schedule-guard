@@ -1,9 +1,5 @@
 # RQ4 — options for evaluating whether explanations improve understanding
 
-> **Draft — awaiting group and supervisor decision.** Prepared for Group 11 (Harrison, Qudus, Marvel, Sayo and Oluwayemi), with drafting assistance from Claude (AI), on 2026-10-29. Nothing
-> here has been run. No code, model, threshold, metric or field contract was changed to write it.
-> The literature named in §4 is given from memory and **must be checked by the group before it is
-> cited** (same rule as the feature catalogue: no citation is invented or assumed verified).
 
 **RQ4:** *To what extent do explainable predictions improve users' understanding and
 interpretation of schedule slippage risks?* (spec §4; objective 8).
