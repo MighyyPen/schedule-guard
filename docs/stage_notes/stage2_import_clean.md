@@ -77,3 +77,5 @@ Run: `make db-init` (once) → `make reproduce`. Import took 196 s and cleaning 
   before it had started.
 - **CI fix 2:** it then failed because `mongo:8.0` refuses to start on the runners' Linux kernel
   (6.19+, SERVER-121912). CI now uses `mongo:8.2` and a ping loop that reports its last error.
+
+Maintained by Group 11

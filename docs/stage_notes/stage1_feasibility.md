@@ -62,3 +62,5 @@ Late issues were moved off their first fix version in 71–96% of cases and on-t
 - **Slow first scan:** a 2.7M-issue pass first ran ~28× slower than expected because Python's
   cyclic garbage collector kept rescanning the retained objects. The report pauses it during the
   pass.
+
+Maintained by Group 11

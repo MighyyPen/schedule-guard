@@ -135,3 +135,5 @@ committed (`data/` is gitignored).
 Disk: the zip is 5.8 GB. A full `mongorestore` would need ~60 GB, so the project never restores
 it whole: stage 1 streams the archive to measure every project, and stage 2 imports only the
 selected projects. Allow ~10 GB free in total.
+
+Maintained by Group 11

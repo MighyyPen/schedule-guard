@@ -179,3 +179,5 @@ only**. The criteria names follow the Co-12 properties of Nauta et al. (to be ch
 - [ ] If (a): who applies for ethics approval, and by when; amend CLAUDE.md §11 + ADR.
 - [ ] If (b) only: agree the RQ4 wording used in the dissertation.
 - [ ] Either way: commit the protocol (§2) or the addendum (§3) before running anything.
+
+Maintained by Group 11

@@ -12,3 +12,5 @@
 None of them refits for the test period or re-scores it. Do **not** run
 `reports/stage8_final/run_final_evaluation.py`. Order: commit protocol §10, then run the three
 analysis scripts, then `make report-tables`, then commit the CSVs and `supplementary_access_log.csv`.
+
+Maintained by Group 11

@@ -123,3 +123,5 @@ labelled data:
 **Decision (ADR 0005):** option A for the main study. C remains an optional stage 8
 sensitivity analysis. Under A, a prediction is identified by `issue_id`, `model_version` and
 `tolerance_days`, and `snapshot_time = deadline_set_at`.
+
+Maintained by Group 11

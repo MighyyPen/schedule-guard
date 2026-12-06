@@ -134,3 +134,5 @@ A chapter-by-chapter map is in [`docs/dissertation_map.md`](dissertation_map.md)
 JRASERVER recency check, seed stability (§11) and `make report-tables`. See its README and `docs/decisions/0009-*`.
 Paste `docs/evaluation_protocol.md (section 10)` into `docs/evaluation_protocol.md` (after §9) and
 commit it **before** running the scripts.
+
+Maintained by Group 11

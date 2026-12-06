@@ -85,3 +85,5 @@ contract-exact synthetic records at each size.
   clicks. Fixed; the risk list is at `/`.
 - **Display ids:** they were lengthened from 6 to 10 hex characters before the app was built
   (ADR 0007).
+
+Maintained by Group 11

@@ -56,3 +56,5 @@ At least 40 included studies, with the schedule- or delay-specific subset report
 
 ## 10. Tools and AI assistance
 Exports were merged, de-duplicated and keyword-filtered with a script written with the help of an AI assistant (Claude, Anthropic). The AI assistant also drafted the initial coding notes and the evidence table, which the reviewers checked and confirmed. Title and abstract decisions were made by the two human screeners. [Group to confirm this statement against the university's rules on AI use before submission.]
+
+Maintained by Group 11

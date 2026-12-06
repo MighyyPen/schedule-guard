@@ -33,3 +33,5 @@ JBIDE has clear signal, FLINK has some, and JRASERVER has essentially none. The 
 - The 90-day late-rate window was biased towards late issues; it is now keyed on when each
   outcome became known.
 - `creator_past_issues` counted the issue itself.
+
+Maintained by Group 11

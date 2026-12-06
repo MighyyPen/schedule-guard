@@ -77,3 +77,5 @@ railway deployment list --service app --json   # wait for SUCCESS
 Delete the `app` service and the `schedule_guard` database in `talented-rebirth` (or the whole
 project, if it was created only for this). Then remove the SSH key with
 `railway ssh keys remove`. Record the date in the data-governance statement.
+
+Maintained by Group 11

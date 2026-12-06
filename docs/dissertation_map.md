@@ -94,3 +94,5 @@ Paths are relative to the repository root. "Note" means `docs/stage_notes/`; "AD
 - The 30-issue hand check (Ch. 6).
 - App screenshots (Ch. 5).
 - Second-machine rebuild, to strengthen the reproducibility claim (Ch. 6–7).
+
+Maintained by Group 11

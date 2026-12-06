@@ -48,3 +48,5 @@ Run: `make reproduce` (or `python -m schedule_guard.pipeline --stages label`, 4 
 - **Stale labels after cleaning:** re-running `clean` alone leaves `labels` from the previous
   run in place. They stay correct only if the clean data is unchanged, so `make reproduce` runs
   every stage in order.
+
+Maintained by Group 11

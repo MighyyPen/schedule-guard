@@ -75,3 +75,5 @@ Run time: 58 minutes for the full search, then 18 seconds for a re-run with cach
   label, seed, training rows), not code. A code change that alters outputs with the same
   inputs (as with the prevalence fix) keeps the version string. Each `models` document
   records `git_commit` to tell such runs apart.
+
+Maintained by Group 11

@@ -15,3 +15,5 @@ as they stand:
 - `explanation_consistency.csv` has no "same top factor" column.
 
 The files from the earlier second-machine rebuild (28/11/2026) are not used anywhere.
+
+Maintained by Group 11

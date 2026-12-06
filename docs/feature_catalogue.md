@@ -99,3 +99,5 @@ Lets the pooled model learn project-level differences.
 | Story points | Almost no story-point history in these projects, so values at the snapshot cannot be rebuilt reliably. |
 | Final status, resolution, votes and watchers | Final state at crawl, with no history for votes or watchers. |
 | Issue text (keywords, sentiment) | Clean data keeps only text lengths (ADR 0004). |
+
+Maintained by Group 11
