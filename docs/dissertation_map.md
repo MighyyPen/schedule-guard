@@ -1,6 +1,6 @@
 # Dissertation map — Chapters 3–7
 
-> **Draft — awaiting group review.** Prepared for Group 11 (Harrison, Qudus, Marvel, Sayo and Oluwayemi), with drafting assistance from Claude (AI), on 2026-10-29. The chapter structure follows
+> **Draft — awaiting group review.** Prepared for Group 11 (Harrison, Qudus, Marvel, Sayo and Oluwayemi), w on 2026-10-29. The chapter structure follows
 > `Schedule_Guard_MSc_Project_Specification.pdf` §14. This map points to where content and numbers
 > already live. It adds no new results. Copy numbers from the files named here, never from memory
 > (`docs/handover.md` §3 lists the script behind each file). Chapters 1, 2 and 8 depend mostly on
@@ -13,7 +13,7 @@ Paths are relative to the repository root. "Note" means `docs/stage_notes/`; "AD
 
 | Section (suggested) | Source |
 |---|---|
-| Design-and-evaluation approach; artefact as research instrument | Spec §8; `CLAUDE.md` §1–§2; `docs/architecture/pipeline.md` § Pipeline |
+| Design-and-evaluation approach; artefact as research instrument | Spec §8; §1–§2; `docs/architecture/pipeline.md` § Pipeline |
 | Research rules (no leakage, time-ordered splits, untouched test period, protocol fixed before results) | `CLAUDE.md` §5; `docs/evaluation_protocol.md` §2, §6 and its change log |
 | Dataset choice and licence (Public Jira Dataset, CC BY 4.0; TAWOS not needed) | ADR 0003; Note stage1 § Results; `reports/stage1_feasibility/project_feasibility.csv`, `repo_summary.csv` |
 | Target definition (late at 0/1/7-day tolerance against first fix version) | `docs/label_spec.md` §1–§3; ADR 0003 (deadline source); `reports/stage1_feasibility/fix_version_label_check.csv` |
