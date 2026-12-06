@@ -1,6 +1,6 @@
 # 0007 — Display id length and uniqueness
 
-- **Status:** Accepted — approved by Blessing on 2026-10-24
+- **Status:** Accepted — approved by marvel on 2026-10-24
 - **Changes:** the field contract's `display_id` format (`docs/data_model.md`, ADR 0005). The
   field name and type are unchanged.
 
