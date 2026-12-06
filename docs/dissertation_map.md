@@ -1,11 +1,5 @@
 # Dissertation map — Chapters 3–7
 
-> **Draft — awaiting group review.** Prepared for Group 11 (Harrison, Qudus, Marvel, Sayo and Oluwayemi), w on 2026-10-29. The chapter structure follows
-> `Schedule_Guard_MSc_Project_Specification.pdf` §14. This map points to where content and numbers
-> already live. It adds no new results. Copy numbers from the files named here, never from memory
-> (`docs/handover.md` §3 lists the script behind each file). Chapters 1, 2 and 8 depend mostly on
-> the literature review and are not mapped.
-
 Paths are relative to the repository root. "Note" means `docs/stage_notes/`; "ADR" means
 `docs/decisions/`.
 
