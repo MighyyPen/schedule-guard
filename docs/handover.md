@@ -1,8 +1,7 @@
 # Hand-over pack — Group 11
 
-> **Draft — awaiting group review.** Prepared for Group 11 (Harrison, Qudus, Marvel, Sayo and Oluwayemi), with drafting assistance from Claude (AI), on 2026-10-29. State at hand-over: all 8 stages done. The test period was evaluated **once**
-> (2026-10-24, commit `232b37e`), and the prototype is frozen (fixes only). `make lint` and
-> `make test` pass (293 passed, 0 skipped, 2026-10-29).
+
+
 
 Read [`CLAUDE.md`](../CLAUDE.md) §5 (research rules) before touching anything. The short version:
 no leakage, time-ordered splits only, and **do not re-score the test period**. Do not re-tune,
