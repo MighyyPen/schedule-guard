@@ -1,6 +1,6 @@
 # 0006 — Additivity tolerance for 32-bit TreeSHAP
 
-- **Status:** Accepted — approved by Blessing on 2026-10-24
+- **Status:** Accepted — approved by Marvel on 2026-10-24
 - **Changes:** `docs/evaluation_protocol.md` §8 (the additivity tolerance)
 
 ## Context
