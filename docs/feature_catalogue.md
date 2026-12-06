@@ -1,10 +1,5 @@
 # Feature catalogue
 
-> **Draft — awaiting group review** (the feature catalogue is owed by Qudus per the meeting brief).
-> Prepared for Group 11 (Harrison, Qudus, Marvel, Sayo and Oluwayemi), with drafting assistance from Claude (AI), on 2026-10-22, from `src/schedule_guard/features/registry.py`. The **literature**
-> column is left for the group to fill in: no source has been checked yet, and no citation is
-> invented here.
-
 **36 features**, all computed at the commitment snapshot (ADR 0005). Every feature
 uses only information available at or before `snapshot_time`.
 `tests/leakage/test_feature_leakage.py` checks each one by rewriting everything after the
