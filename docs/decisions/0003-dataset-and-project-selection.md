@@ -1,6 +1,6 @@
 # 0003 — Dataset, deadline source and project selection
 
-- **Status:** Accepted — approved by Blessing on 2026-10-22 (deadline source, the three
+- **Status:** Accepted — approved by Olayemi on 2026-10-22 (deadline source, the three
   projects and the qualification thresholds)
 - **Date:** 2026-10-22
 - **Evidence:** `reports/stage1_feasibility/` (scripts + generated tables)
