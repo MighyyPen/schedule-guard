@@ -1,6 +1,6 @@
 # Review protocol: Schedule Guard literature review
 
-Written 29/11/2026 from the project specification (Qudus Oba, B01826698) and the record of what was done. Where the review differs from the specification, Section 9 says so. Sections 5 to 8 are partly pending (full-text stage).
+Written 29/11/2026 from the project specification (Qudus Oba, B01828003) and the record of what was done. Where the review differs from the specification, Section 9 says so. Sections 5 to 8 are partly pending (full-text stage).
 
 ## 1. Aim and questions
 Establish, through a systematic and repeatable review, what is known about predicting and explaining schedule slippage from issue-tracker data, how such predictions are validated, benchmarked and explained, and which issue-tracker features the evidence supports (supports RQ1, RQ2 and RQ4).
